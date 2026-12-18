@@ -1,0 +1,309 @@
+/* =====================================================
+   PERSONAL PORTFOLIO WEBSITE
+   RESPONSIVE DESIGN
+   File: css/responsive.css
+===================================================== */
+
+/* Large Tablets and Small Laptops */
+@media (max-width: 1024px) {
+  :root {
+    --section-padding: 75px 0;
+    --container-width: 960px;
+  }
+
+  .section-heading h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 65px 0;
+  }
+
+  html {
+    scroll-padding-top: 70px;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .section-heading h2 {
+    font-size: 1.8rem;
+  }
+
+  .btn {
+    padding: 11px 23px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 576px) {
+  :root {
+    --section-padding: 55px 0;
+  }
+
+  body {
+    font-size: 0.95rem;
+  }
+
+  .container {
+    width: 92%;
+  }
+
+  .section-heading h2 {
+    font-size: 1.65rem;
+  }
+
+  .section-heading p {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 375px) {
+  .section-heading h2 {
+    font-size: 1.45rem;
+  }
+
+  .btn {
+    padding: 9px 16px;
+  }
+}
+/* =========================================
+   HERO RESPONSIVENESS
+========================================= */
+
+@media (max-width: 991px) {
+  .hero-section {
+    padding: 90px 0;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons,
+  .hero-socials {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    margin-top: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    padding: 75px 0;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+    letter-spacing: -1px;
+  }
+
+  .hero-tagline {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .hero-socials {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .hero-socials span {
+    width: 100%;
+  }
+
+  .hero-visual {
+    min-height: 430px;
+  }
+
+  .hero-main-card {
+    padding: 25px;
+    max-width: 330px;
+  }
+
+  .hero-floating-card {
+    font-size: 10px;
+    padding: 10px 12px;
+  }
+
+  .hero-floating-top {
+    right: 0;
+  }
+
+  .hero-floating-bottom {
+    left: 0;
+  }
+}
+/* =========================================
+   NAVIGATION RESPONSIVENESS
+========================================= */
+
+@media (max-width: 991px) {
+  .navbar-toggle {
+    display: block;
+    z-index: 1002;
+  }
+
+  .navbar-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: #080d1a;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+
+    transition: all 0.3s ease;
+  }
+
+  .navbar-menu.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .navbar-menu > a {
+    width: 100%;
+  }
+
+  .navbar-menu .btn {
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar {
+    padding: 15px 0;
+  }
+
+  .navbar-brand {
+    font-size: 22px;
+  }
+}
+/* =========================================
+   ABOUT RESPONSIVENESS
+========================================= */
+
+@media (max-width: 767px) {
+  .about-visual {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .about-visual-card {
+    padding: 18px;
+  }
+
+  .about-visual-card h3 {
+    font-size: 16px;
+  }
+
+  .about-visual-card p {
+    font-size: 13px;
+  }
+
+  .about-info-card {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 400px) {
+  .about-visual {
+    grid-template-columns: 1fr;
+  }
+
+  .about-visual-brand {
+    grid-column: span 1;
+  }
+}
+/* =========================================
+   PROJECTS RESPONSIVENESS
+========================================= */
+
+@media (max-width: 576px) {
+  .project-image {
+    height: 190px;
+  }
+
+  .project-content {
+    padding: 20px;
+  }
+
+  .project-content h3 {
+    font-size: 19px;
+  }
+}
+
+/*====================================
+reveal
+=====================================*/
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* =====================================
+   back home buton
+===================================== */
+
+@media (max-width: 576px) {
+  .back-home-fixed {
+    left: 15px;
+    bottom: 15px;
+    padding: 12px 16px;
+    font-size: 0.82rem;
+  }
+}

@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore innovative software products and digital solutions developed by Peniricks Software Solutions."
+    />
+
+    <meta
+      name="keywords"
+      content="Peniricks Software Solutions, software products, applications, automation, AI, technology"
+    />
+
+    <meta name="author" content="Peniricks Software Solutions" />
+
+    <title>Our Products | Peniricks Software Solutions</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- BOOTSTRAP CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- BOOTSTRAP ICONS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- WEBSITE CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages/products.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body class="products-page">
+    <!-- FIXED BACK TO HOME -->
+    <a href="index.html" class="back-home-fixed">
+      <i class="bi bi-arrow-left"></i>
+      <span>Back to Home</span>
+    </a>
+
+    <!-- NAVIGATION -->
+    <div id="navbar-container"></div>
+
+    <main>
+      <!-- =====================================
+             1. PRODUCTS HERO
+        ====================================== -->
+
+      <section class="products-hero">
+        <div class="container">
+          <div class="products-hero-content text-center reveal">
+            <span class="section-label"> OUR DIGITAL PRODUCTS </span>
+
+            <h1>
+              Software That
+              <span>Solves Real Problems</span>
+            </h1>
+
+            <p>
+              Discover innovative software products and digital solutions
+              developed to simplify processes, improve productivity and create
+              meaningful digital experiences.
+            </p>
+
+            <div class="products-hero-actions">
+              <a href="#products-catalog" class="btn btn-primary">
+                Explore Products
+                <i class="bi bi-arrow-down"></i>
+              </a>
+
+              <a href="contact.html" class="btn btn-outline-primary">
+                Request a Solution
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             2. PRODUCT HIGHLIGHTS
+        ====================================== -->
+
+      <section class="products-highlights">
+        <div class="container">
+          <div class="row g-4 text-center">
+            <div class="col-6 col-lg-3">
+              <div class="product-highlight-card">
+                <i class="bi bi-lightbulb"></i>
+                <h3>Innovation</h3>
+                <p>Creative digital solutions</p>
+              </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+              <div class="product-highlight-card">
+                <i class="bi bi-shield-check"></i>
+                <h3>Security</h3>
+                <p>Security-conscious development</p>
+              </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+              <div class="product-highlight-card">
+                <i class="bi bi-gear-wide-connected"></i>
+                <h3>Efficiency</h3>
+                <p>Smarter business processes</p>
+              </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+              <div class="product-highlight-card">
+                <i class="bi bi-arrow-up-right-circle"></i>
+                <h3>Scalability</h3>
+                <p>Solutions built for growth</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             3. PRODUCTS CATALOG
+        ====================================== -->
+
+      <section class="products-catalog section-padding" id="products-catalog">
+        <div class="container">
+          <!-- SECTION HEADING -->
+
+          <div class="section-heading text-center reveal">
+            <span class="section-label"> PRODUCT COLLECTION </span>
+
+            <h2 class="section-title">
+              Explore Our
+              <span>Products</span>
+            </h2>
+
+            <p>
+              Browse our software products and discover solutions designed for
+              different needs.
+            </p>
+          </div>
+
+          <!-- SEARCH AND SORT -->
+
+          <div class="products-controls mt-5">
+            <div class="row g-3 align-items-center">
+              <!-- SEARCH -->
+
+              <div class="col-lg-8">
+                <div class="product-search-wrapper">
+                  <i class="bi bi-search"></i>
+
+                  <input
+                    type="search"
+                    id="productSearch"
+                    class="form-control"
+                    placeholder="Search products..."
+                    aria-label="Search products"
+                  />
+                </div>
+              </div>
+
+              <!-- SORT -->
+
+              <div class="col-lg-4">
+                <select
+                  id="productSort"
+                  class="form-select"
+                  aria-label="Sort products"
+                >
+                <option value="default">Default Order</option>
+                <option value="name">Name: A to Z</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+
+                  <option value="price-desc">Price: High to Low</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- PRODUCT CATEGORY FILTERS -->
+
+            <div class="product-filters d-flex flex-wrap justify-content-center gap-2 mt-4">
+            
+                <button class="btn btn-primary active" data-filter="all">
+                    All Products
+                </button>
+            
+                <button class="btn btn-outline-primary" data-filter="chama">
+                    Chama Management
+                </button>
+            
+                <button class="btn btn-outline-primary" data-filter="barcode">
+                    Barcode Solutions
+                </button>
+            
+                <button class="btn btn-outline-primary" data-filter="mobile">
+                    Android Applications
+                </button>
+            
+            </div>
+
+           
+
+          <!-- =================================
+                     PRODUCT LIST
+                ================================== -->
+
+          <div class="row g-4 mt-4" id="products-container">
+            <!-- =====================================
+            PRODUCT ONE: CHAMABSE
+       ====================================== -->
+       
+       <div class="col-md-6 col-lg-4 product-card reveal"
+            data-category="chama"
+            data-price="0"
+            data-name="Chamabse Chama Management Software">
+       
+           <article class="product-item h-100">
+       
+               <div class="product-image product-image-one">
+       
+                   <i class="bi bi-people-fill"></i>
+       
+                   <span class="product-status">Software</span>
+       
+               </div>
+       
+               <div class="product-content">
+       
+                   <span class="product-category">
+                       Chama Management
+                   </span>
+       
+                   <h3>Chamabse</h3>
+       
+                   <p>
+                       A dedicated chama management software designed
+                       to simplify group administration, member management,
+                       financial records and contribution tracking.
+                   </p>
+       
+                   <div class="product-technologies">
+                       <span>Management</span>
+                       <span>Finance</span>
+                       <span>Digital Records</span>
+                   </div>
+       
+                   <div class="product-footer">
+       
+                       <span class="product-price">
+                           Contact for pricing
+                       </span>
+       
+                       <a href="contact.html" class="product-link">
+                           Enquire
+                           <i class="bi bi-arrow-right"></i>
+                       </a>
+       
+                   </div>
+       
+               </div>
+       
+           </article>
+       
+       </div>
+       
+       
+       <!-- =====================================
+            PRODUCT TWO: PENINA
+       ====================================== -->
+       
+       <div class="col-md-6 col-lg-4 product-card reveal"
+            data-category="barcode"
+            data-price="0"
+            data-name="Penina PDF417 Barcode Scanner and Encoder">
+       
+           <article class="product-item h-100">
+       
+               <div class="product-image product-image-two">
+       
+                   <i class="bi bi-upc-scan"></i>
+       
+                   <span class="product-status">Software</span>
+       
+               </div>
+       
+               <div class="product-content">
+       
+                   <span class="product-category">
+                       Barcode Technology
+                   </span>
+       
+                   <h3>Penina</h3>
+       
+                   <p>
+                       A specialised PDF417 barcode solution that
+                       provides barcode scanning and encoding
+                       capabilities for digital information processing.
+                   </p>
+       
+                   <div class="product-technologies">
+                       <span>PDF417</span>
+                       <span>Barcode Scanning</span>
+                       <span>Encoding</span>
+                   </div>
+       
+                   <div class="product-footer">
+       
+                       <span class="product-price">
+                           Contact for pricing
+                       </span>
+       
+                       <a href="contact.html" class="product-link">
+                           Enquire
+                           <i class="bi bi-arrow-right"></i>
+                       </a>
+       
+                   </div>
+       
+               </div>
+       
+           </article>
+       
+       </div>
+       
+       
+       <!-- =====================================
+            PRODUCT THREE: AKIBA
+       ====================================== -->
+       
+       <div class="col-md-6 col-lg-4 product-card reveal"
+            data-category="mobile"
+            data-price="0"
+            data-name="Akiba Android Savings Enforcer">
+       
+           <article class="product-item h-100">
+       
+               <div class="product-image product-image-three">
+       
+                   <i class="bi bi-piggy-bank-fill"></i>
+       
+                   <span class="product-status">Android App</span>
+       
+               </div>
+       
+               <div class="product-content">
+       
+                   <span class="product-category">
+                       Financial Technology
+                   </span>
+       
+                   <h3>Akiba</h3>
+       
+                   <p>
+                       An Android savings enforcer designed to help
+                       low-income earners overcome saving challenges,
+                       build financial discipline and develop consistent
+                       savings habits.
+                   </p>
+       
+                   <div class="product-technologies">
+                       <span>Android</span>
+                       <span>Kotlin</span>
+                       <span>Financial Technology</span>
+                   </div>
+       
+                   <div class="product-footer">
+       
+                       <span class="product-price">
+                           Contact for pricing
+                       </span>
+       
+                       <a href="contact.html" class="product-link">
+                           Enquire
+                           <i class="bi bi-arrow-right"></i>
+                       </a>
+       
+                   </div>
+       
+               </div>
+       
+           </article>
+       
+       </div>
+
+            <!-- PRODUCT FOUR -->
+
+            <div
+              class="col-md-6 col-lg-4 product-card reveal"
+              data-category="automation"
+              data-price="0"
+              data-name="Business Automation System"
+            >
+              <article class="product-item h-100">
+                <div class="product-image product-image-four">
+                  <i class="bi bi-gear-wide-connected"></i>
+
+                  <span class="product-status"> Solution </span>
+                </div>
+
+                <div class="product-content">
+                  <span class="product-category"> Business Automation </span>
+
+                  <h3>Business Automation System</h3>
+
+                  <p>
+                    Automation software designed to reduce repetitive tasks and
+                    improve business workflow efficiency.
+                  </p>
+
+                  <div class="product-technologies">
+                    <span>Python</span>
+                    <span>Django</span>
+                  </div>
+
+                  <div class="product-footer">
+                    <span class="product-price"> Contact for pricing </span>
+
+                    <a href="contact.html" class="product-link">
+                      Enquire
+                      <i class="bi bi-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- PRODUCT FIVE -->
+
+            <div
+              class="col-md-6 col-lg-4 product-card reveal"
+              data-category="ai"
+              data-price="0"
+              data-name="AI Intelligent Solutions"
+            >
+              <article class="product-item h-100">
+                <div class="product-image product-image-five">
+                  <i class="bi bi-robot"></i>
+
+                  <span class="product-status"> Solution </span>
+                </div>
+
+                <div class="product-content">
+                  <span class="product-category">
+                    Artificial Intelligence
+                  </span>
+
+                  <h3>AI Intelligent Solutions</h3>
+
+                  <p>
+                    Intelligent applications and AI-powered workflows designed
+                    to support smarter operations.
+                  </p>
+
+                  <div class="product-technologies">
+                    <span>Python</span>
+                    <span>AI</span>
+                    <span>APIs</span>
+                  </div>
+
+                  <div class="product-footer">
+                    <span class="product-price"> Contact for pricing </span>
+
+                    <a href="contact.html" class="product-link">
+                      Enquire
+                      <i class="bi bi-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- PRODUCT SIX -->
+
+            <div
+              class="col-md-6 col-lg-4 product-card reveal"
+              data-category="security"
+              data-price="0"
+              data-name="Cybersecurity Solutions"
+            >
+              <article class="product-item h-100">
+                <div class="product-image product-image-six">
+                  <i class="bi bi-shield-lock"></i>
+
+                  <span class="product-status"> Solution </span>
+                </div>
+
+                <div class="product-content">
+                  <span class="product-category"> Cybersecurity </span>
+
+                  <h3>Cybersecurity Solutions</h3>
+
+                  <p>
+                    Defensive security solutions focused on system protection,
+                    security assessment and research.
+                  </p>
+
+                  <div class="product-technologies">
+                    <span>Python</span>
+                    <span>Security</span>
+                  </div>
+
+                  <div class="product-footer">
+                    <span class="product-price"> Contact for pricing </span>
+
+                    <a href="contact.html" class="product-link">
+                      Enquire
+                      <i class="bi bi-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- NO PRODUCTS MESSAGE -->
+
+          <div class="no-products text-center py-5" hidden>
+            <i class="bi bi-search"></i>
+
+            <h3>No Products Found</h3>
+
+            <p>
+              No products match your search. Try another keyword or category.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             4. CUSTOM SOLUTION SECTION
+        ====================================== -->
+
+      <section class="custom-product-section section-padding">
+        <div class="container">
+          <div class="custom-product-content text-center reveal">
+            <span class="section-label"> NEED SOMETHING DIFFERENT? </span>
+
+            <h2>
+              Have a Unique Idea?
+              <span>Let's Build It.</span>
+            </h2>
+
+            <p>
+              Not finding what you need? We develop custom software solutions
+              tailored to specific business and individual requirements.
+            </p>
+
+            <a href="contact.html" class="btn btn-primary">
+              Discuss Your Idea
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+
+    <div id="footer-container"></div>
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <!-- BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- COMPONENTS -->
+    <script src="js/components/notifications.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/footer.js"></script>
+
+    <!-- SHARED FUNCTIONALITY -->
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- PRODUCTS PAGE -->
+    <script src="js/pages/products.js"></script>
+  </body>
+</html>

@@ -1,0 +1,575 @@
+/* =====================================================
+   PENIRICKS SOFTWARE SOLUTIONS
+   ABOUT PAGE STYLESHEET
+   File: css/pages/about.css
+===================================================== */
+
+/* =====================================================
+   1. ABOUT HERO
+===================================================== */
+
+.about-hero {
+  position: relative;
+  padding: 130px 0 110px;
+  overflow: hidden;
+  background: var(--bg-secondary, #f8fafc);
+}
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  top: -180px;
+  right: -120px;
+  border-radius: 50%;
+  background: rgba(37, 99, 235, 0.08);
+  filter: blur(5px);
+}
+
+.about-hero::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  bottom: -150px;
+  left: -100px;
+  border-radius: 50%;
+  background: rgba(14, 165, 233, 0.08);
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-hero h1 {
+  margin: 20px 0;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--heading-color, #0f172a);
+}
+
+.about-hero h1 span {
+  display: block;
+  color: var(--primary-color, #2563eb);
+}
+
+.about-hero p {
+  max-width: 720px;
+  margin: 0 auto 30px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-color, #64748b);
+}
+
+.about-hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* =====================================================
+   2. COMPANY INTRODUCTION
+===================================================== */
+
+.about-introduction {
+  background: var(--bg-primary, #ffffff);
+}
+
+.about-introduction .section-title {
+  margin-bottom: 25px;
+}
+
+.about-introduction p {
+  margin-bottom: 18px;
+  line-height: 1.9;
+  color: var(--text-color, #64748b);
+}
+
+.about-visual {
+  position: relative;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #0f172a, #1e40af);
+}
+
+.about-visual::before,
+.about-visual::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.about-visual::before {
+  width: 350px;
+  height: 350px;
+  top: -150px;
+  right: -100px;
+}
+
+.about-visual::after {
+  width: 250px;
+  height: 250px;
+  bottom: -120px;
+  left: -80px;
+}
+
+.about-visual-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #ffffff;
+}
+
+.about-visual-icon {
+  width: 85px;
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 2.5rem;
+}
+
+.about-visual-content h3 {
+  margin-bottom: 15px;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.about-visual-content p {
+  max-width: 350px;
+  margin: auto;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.about-visual-decoration {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 35px;
+  font-size: 1.7rem;
+  color: #93c5fd;
+}
+
+/* =====================================================
+   3. MISSION AND VISION
+===================================================== */
+
+.mission-vision {
+  background: var(--bg-secondary, #f8fafc);
+}
+
+.purpose-card {
+  height: 100%;
+  padding: 40px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 20px;
+  background: var(--card-bg, #ffffff);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.purpose-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+.purpose-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  border-radius: 16px;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--primary-color, #2563eb);
+  font-size: 1.8rem;
+}
+
+.purpose-card h3 {
+  margin-bottom: 18px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--heading-color, #0f172a);
+}
+
+.purpose-card p {
+  margin: 0;
+  line-height: 1.9;
+  color: var(--text-color, #64748b);
+}
+
+/* =====================================================
+   4. CORE VALUES
+===================================================== */
+
+.core-values {
+  background: var(--bg-primary, #ffffff);
+}
+
+.value-card {
+  height: 100%;
+  padding: 32px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 18px;
+  background: var(--card-bg, #ffffff);
+  transition: all 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--primary-color, #2563eb);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.07);
+}
+
+.value-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--primary-color, #2563eb);
+  font-size: 1.6rem;
+}
+
+.value-card h3 {
+  margin-bottom: 13px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--heading-color, #0f172a);
+}
+
+.value-card p {
+  margin: 0;
+  line-height: 1.8;
+  color: var(--text-color, #64748b);
+}
+
+/* =====================================================
+   5. CAPABILITIES
+===================================================== */
+
+.about-capabilities {
+  background: var(--bg-secondary, #f8fafc);
+}
+
+.capability-card {
+  height: 100%;
+  padding: 35px;
+  border-radius: 18px;
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  transition: all 0.3s ease;
+}
+
+.capability-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+}
+
+.capability-card > i {
+  display: inline-flex;
+  margin-bottom: 22px;
+  font-size: 2.2rem;
+  color: var(--primary-color, #2563eb);
+}
+
+.capability-card h3 {
+  margin-bottom: 14px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--heading-color, #0f172a);
+}
+
+.capability-card p {
+  margin: 0;
+  line-height: 1.8;
+  color: var(--text-color, #64748b);
+}
+
+/* =====================================================
+   6. TECHNOLOGIES
+===================================================== */
+
+.about-technologies {
+  background: var(--bg-primary, #ffffff);
+}
+
+.technology-groups {
+  max-width: 950px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.technology-group {
+  margin-bottom: 35px;
+  padding: 35px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 18px;
+  background: var(--card-bg, #ffffff);
+}
+
+.technology-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--heading-color, #0f172a);
+}
+
+.technology-group h3 i {
+  color: var(--primary-color, #2563eb);
+}
+
+.technology-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.technology-list span {
+  padding: 10px 20px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 30px;
+  background: var(--bg-secondary, #f8fafc);
+  color: var(--heading-color, #0f172a);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.technology-list span:hover {
+  border-color: var(--primary-color, #2563eb);
+  background: var(--primary-color, #2563eb);
+  color: #ffffff;
+}
+
+/* =====================================================
+   7. FOUNDER SECTION
+===================================================== */
+
+.founder-section {
+  background: var(--bg-secondary, #f8fafc);
+}
+
+.founder-visual {
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #0f172a, #1e40af);
+}
+
+.founder-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  color: #ffffff;
+}
+
+.founder-placeholder i {
+  font-size: 8rem;
+  color: #93c5fd;
+}
+
+.founder-placeholder span {
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.founder-name {
+  margin-bottom: 8px;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--heading-color, #0f172a);
+}
+
+.founder-role {
+  margin-bottom: 22px;
+  font-weight: 600;
+  color: var(--primary-color, #2563eb);
+}
+
+.founder-section p {
+  line-height: 1.9;
+  color: var(--text-color, #64748b);
+}
+
+/* =====================================================
+   8. ABOUT CALL TO ACTION
+===================================================== */
+
+.about-cta {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f172a, #1e40af);
+}
+
+.about-cta::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  top: -200px;
+  right: -100px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.about-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: auto;
+}
+
+.about-cta h2 {
+  margin: 20px 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.about-cta h2 span {
+  display: block;
+  color: #93c5fd;
+}
+
+.about-cta p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.about-cta-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* =====================================================
+   9. SHARED TEXT LINKS
+===================================================== */
+
+.about-introduction .text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  font-weight: 700;
+  color: var(--primary-color, #2563eb);
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.about-introduction .text-link:hover {
+  gap: 16px;
+}
+
+/* =====================================================
+   10. RESPONSIVE STYLING
+===================================================== */
+
+@media (max-width: 991px) {
+  .about-hero {
+    padding: 100px 0 80px;
+  }
+
+  .about-visual {
+    min-height: 350px;
+  }
+
+  .founder-visual {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-hero {
+    padding: 85px 0 70px;
+  }
+
+  .about-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .about-hero p {
+    font-size: 1rem;
+  }
+
+  .purpose-card,
+  .value-card,
+  .capability-card {
+    padding: 25px;
+  }
+
+  .about-visual {
+    min-height: 300px;
+    padding: 30px;
+  }
+
+  .technology-group {
+    padding: 25px;
+  }
+
+  .founder-visual {
+    min-height: 300px;
+  }
+
+  .about-cta h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero h1 {
+    font-size: 2.1rem;
+  }
+
+  .about-hero-actions,
+  .about-cta-actions {
+    flex-direction: column;
+  }
+
+  .about-hero-actions .btn,
+  .about-cta-actions .btn {
+    width: 100%;
+  }
+
+  .technology-list {
+    gap: 8px;
+  }
+
+  .technology-list span {
+    padding: 8px 14px;
+    font-size: 0.82rem;
+  }
+}

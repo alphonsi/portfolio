@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore software products, web applications, automation systems and innovative technology solutions developed by Peniricks Software Solutions."
+    />
+
+    <meta
+      name="keywords"
+      content="Peniricks Software Solutions, software projects, web development, automation, AI, cybersecurity"
+    />
+
+    <meta name="author" content="Peniricks Software Solutions" />
+
+    <title>Our Projects | Peniricks Software Solutions</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- BOOTSTRAP ICONS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- PAGE CSS -->
+    <link rel="stylesheet" href="css/pages/projects.css" />
+  </head>
+
+  <body class="projects-page">
+    <!-- NAVIGATION -->
+    <header id="navbar-container"></header>
+    <!-- FIXED BACK TO HOME BUTTON -->
+
+    <a href="index.html" class="back-home-fixed">
+      <i class="bi bi-arrow-left"></i>
+      <span>Back to Home</span>
+    </a>
+    <!-- ==========================================
+         PROJECTS HERO SECTION
+    =========================================== -->
+
+    <section class="projects-hero">
+      <div class="container">
+        <div class="projects-hero-content text-center">
+          <span class="section-subtitle"> OUR WORK </span>
+
+          <h1>
+            Building Technology.
+            <span>Creating Impact.</span>
+          </h1>
+
+          <p>
+            Explore our collection of software products, digital solutions and
+            innovative technology projects designed to solve real-world
+            problems.
+          </p>
+
+          <div class="projects-hero-actions">
+            <a href="#projects-section" class="btn btn-primary">
+              Explore Projects
+              <i class="bi bi-arrow-down"></i>
+            </a>
+
+            <a href="contact.html" class="btn btn-outline-primary">
+              Start a Project
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PROJECT STATISTICS
+    =========================================== -->
+
+    <section class="projects-stats">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <h3>01</h3>
+              <p>Software Solutions</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <h3>01</h3>
+              <p>Technologies Used</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <h3>01</h3>
+              <p>Innovation</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <h3>24/7</h3>
+              <p>Commitment to Excellence</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PROJECTS SECTION
+    =========================================== -->
+
+    <section class="projects-section py-5" id="projects-section">
+      <div class="container">
+        <!-- SECTION HEADING -->
+
+        <div class="section-heading text-center mb-5">
+          <span class="section-subtitle"> OUR PORTFOLIO </span>
+
+          <h2>Explore Our Projects</h2>
+
+          <p>
+            Discover the solutions we are building across different technology
+            domains.
+          </p>
+        </div>
+
+        <!-- ==================================
+                 SEARCH AND FILTER
+            =================================== -->
+
+        <div class="projects-controls mb-5">
+          <!-- SEARCH -->
+
+          <div class="project-search-wrapper">
+            <i class="bi bi-search"></i>
+
+            <input
+              type="search"
+              id="projectSearch"
+              class="form-control"
+              placeholder="Search projects..."
+              aria-label="Search projects"
+            />
+          </div>
+
+          <!-- CATEGORY FILTERS -->
+
+          <div
+            class="project-filters d-flex flex-wrap justify-content-center gap-2 mt-4"
+          >
+            <button
+              class="btn btn-primary active"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All Projects
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="web"
+              aria-pressed="false"
+            >
+              Web Development
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="automation"
+              aria-pressed="false"
+            >
+              Automation
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="ai"
+              aria-pressed="false"
+            >
+              AI & Agentic Systems
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="desktop"
+              aria-pressed="false"
+            >
+              Desktop Applications
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="mobile"
+              aria-pressed="false"
+            >
+              Mobile Applications
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="cybersecurity"
+              aria-pressed="false"
+            >
+              Cybersecurity
+            </button>
+          </div>
+        </div>
+
+        <!-- ==================================
+                 PROJECT CARDS
+            =================================== -->
+
+        <div class="row g-4" id="projects-container">
+          <!-- PROJECT ONE -->
+
+          <div class="col-md-6 col-lg-4 project-card" data-category="web">
+            <article class="project-item h-100">
+              <div class="project-image project-image-one">
+                <i class="bi bi-globe2"></i>
+
+                <span>01</span>
+              </div>
+
+              <div class="project-content">
+                <div class="project-tags">
+                  <span>Web Development</span>
+                </div>
+
+                <h3>Project Name</h3>
+
+                <p>
+                  A modern web-based solution designed to improve business
+                  operations and provide efficient digital experiences.
+                </p>
+
+                <div class="project-technologies">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>Django</span>
+                </div>
+
+                <a href="project-details.html" class="project-link">
+                  View Project
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- PROJECT TWO -->
+
+          <div
+            class="col-md-6 col-lg-4 project-card"
+            data-category="automation"
+          >
+            <article class="project-item h-100">
+              <div class="project-image project-image-two">
+                <i class="bi bi-gear-wide-connected"></i>
+
+                <span>02</span>
+              </div>
+
+              <div class="project-content">
+                <div class="project-tags">
+                  <span>Business Automation</span>
+                </div>
+
+                <h3>Automation System</h3>
+
+                <p>
+                  An intelligent automation solution designed to streamline
+                  repetitive business processes and improve operational
+                  efficiency.
+                </p>
+
+                <div class="project-technologies">
+                  <span>Python</span>
+                  <span>Django</span>
+                  <span>PostgreSQL</span>
+                </div>
+
+                <a href="project-details.html" class="project-link">
+                  View Project
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- PROJECT THREE -->
+
+          <div class="col-md-6 col-lg-4 project-card" data-category="ai">
+            <article class="project-item h-100">
+              <div class="project-image project-image-three">
+                <i class="bi bi-robot"></i>
+
+                <span>03</span>
+              </div>
+
+              <div class="project-content">
+                <div class="project-tags">
+                  <span>AI & Agentic Systems</span>
+                </div>
+
+                <h3>AI Intelligent Assistant</h3>
+
+                <p>
+                  An AI-powered solution designed to support intelligent
+                  interactions, automated workflows and decision support.
+                </p>
+
+                <div class="project-technologies">
+                  <span>Python</span>
+                  <span>AI</span>
+                  <span>APIs</span>
+                </div>
+
+                <a href="project-details.html" class="project-link">
+                  View Project
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- PROJECT FOUR -->
+
+          <div class="col-md-6 col-lg-4 project-card" data-category="desktop">
+            <article class="project-item h-100">
+              <div class="project-image project-image-four">
+                <i class="bi bi-pc-display"></i>
+
+                <span>04</span>
+              </div>
+
+              <div class="project-content">
+                <div class="project-tags">
+                  <span>Desktop Applications</span>
+                </div>
+
+                <h3>Desktop Management System</h3>
+
+                <p>
+                  A desktop application developed to simplify management tasks
+                  and provide an efficient user experience.
+                </p>
+
+                <div class="project-technologies">
+                  <span>Python</span>
+                  <span>Desktop</span>
+                </div>
+
+                <a href="project-details.html" class="project-link">
+                  View Project
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- PROJECT FIVE -->
+
+          <div class="col-md-6 col-lg-4 project-card" data-category="mobile">
+            <article class="project-item h-100">
+              <div class="project-image project-image-five">
+                <i class="bi bi-phone"></i>
+
+                <span>05</span>
+              </div>
+
+              <div class="project-content">
+                <div class="project-tags">
+                  <span>Mobile Applications</span>
+                </div>
+
+                <h3>Mobile Application</h3>
+
+                <p>
+                  A mobile application focused on delivering accessible and
+                  reliable digital services through Android.
+                </p>
+
+                <div class="project-technologies">
+                  <span>Kotlin</span>
+                  <span>Android</span>
+                </div>
+
+                <a href="project-details.html" class="project-link">
+                  View Project
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- PROJECT SIX -->
+
+          <div
+            class="col-md-6 col-lg-4 project-card"
+            data-category="cybersecurity"
+          >
+            <article class="project-item h-100">
+              <div class="project-image project-image-six">
+                <i class="bi bi-shield-check"></i>
+
+                <span>06</span>
+              </div>
+
+              <div class="project-content">
+                <div class="project-tags">
+                  <span>Cybersecurity</span>
+                </div>
+
+                <h3>Security Research Solution</h3>
+
+                <p>
+                  A security-focused research solution supporting vulnerability
+                  assessment, defensive security testing and system protection.
+                </p>
+
+                <div class="project-technologies">
+                  <span>Python</span>
+                  <span>Security Research</span>
+                </div>
+
+                <a href="project-details.html" class="project-link">
+                  View Project
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==================================
+                 NO RESULTS MESSAGE
+            =================================== -->
+
+        <div class="no-projects text-center py-5" hidden>
+          <i class="bi bi-search fs-1"></i>
+
+          <h3 class="mt-3">No Projects Found</h3>
+
+          <p>
+            We couldn't find any projects matching your search. Try another
+            keyword or category.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CALL TO ACTION
+    =========================================== -->
+
+    <section class="projects-cta py-5">
+      <div class="container">
+        <div class="projects-cta-content text-center">
+          <span class="section-subtitle"> HAVE AN IDEA? </span>
+
+          <h2>Let's Build Something Amazing Together.</h2>
+
+          <p>
+            Have a business challenge or an innovative idea? Let's turn it into
+            a working solution.
+          </p>
+
+          <a href="contact.html" class="btn btn-primary">
+            Start a Project
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer id="footer-container"></footer>
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <!-- BOOTSTRAP JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CORE JAVASCRIPT -->
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+
+    <!-- COMPONENTS -->
+
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/notifications.js"></script>
+
+    <!-- SHARED FUNCTIONALITY -->
+
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+
+    <!-- MAIN JAVASCRIPT -->
+
+    <script src="js/main.js"></script>
+
+    <!-- PAGE JAVASCRIPT -->
+
+    <script src="js/pages/projects.js"></script>
+  </body>
+</html>

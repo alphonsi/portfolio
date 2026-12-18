@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore technology insights, software development articles, AI innovations, automation and cybersecurity insights from Peniricks Software Solutions."
+    />
+
+    <meta
+      name="keywords"
+      content="Peniricks Software Solutions, technology blog, software development, AI, automation, cybersecurity"
+    />
+
+    <meta name="author" content="Peniricks Software Solutions" />
+
+    <title>Technology Blog | Peniricks Software Solutions</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- BOOTSTRAP ICONS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- PAGE CSS -->
+    <link rel="stylesheet" href="css/pages/blog.css" />
+  </head>
+
+  <body class="blog-page">
+    <!-- NAVIGATION -->
+    <header id="navbar-container"></header>
+
+    <!-- BACK TO HOME -->
+    <a href="index.html" class="back-home-fixed">
+      <i class="bi bi-arrow-left"></i>
+      <span>Back to Home</span>
+    </a>
+
+    <!-- ==========================================
+         BLOG HERO SECTION
+    =========================================== -->
+
+    <section class="blog-hero">
+      <div class="container">
+        <div class="blog-hero-content text-center">
+          <span class="section-subtitle"> KNOWLEDGE & INNOVATION </span>
+
+          <h1>
+            Ideas, Insights &
+            <span>Technology.</span>
+          </h1>
+
+          <p>
+            Explore ideas, technical insights and practical knowledge covering
+            software development, artificial intelligence, business automation
+            and cybersecurity.
+          </p>
+
+          <div class="blog-hero-actions">
+            <a href="#blog-section" class="btn btn-primary">
+              Explore Articles
+              <i class="bi bi-arrow-down"></i>
+            </a>
+
+            <a href="contact.html" class="btn btn-outline-primary">
+              Work With Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         BLOG STATISTICS
+    =========================================== -->
+
+    <section class="blog-stats">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <div class="blog-stat-card">
+              <h3>06</h3>
+              <p>Technology Topics</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="blog-stat-card">
+              <h3>01</h3>
+              <p>Knowledge Hub</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="blog-stat-card">
+              <h3>24/7</h3>
+              <p>Learning & Innovation</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="blog-stat-card">
+              <h3>∞</h3>
+              <p>Ideas to Explore</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         BLOG ARTICLES SECTION
+    =========================================== -->
+
+    <section class="blog-section py-5" id="blog-section">
+      <div class="container">
+        <!-- SECTION HEADING -->
+
+        <div class="section-heading text-center mb-5">
+          <span class="section-subtitle"> THE LATEST INSIGHTS </span>
+
+          <h2>Explore Our Articles</h2>
+
+          <p>
+            Discover information and perspectives on the technologies shaping
+            modern businesses and digital experiences.
+          </p>
+        </div>
+
+        <!-- SEARCH AND SORT -->
+
+        <div class="blog-controls mb-5">
+          <div class="row g-3 justify-content-center">
+            <div class="col-lg-7">
+              <div class="blog-search-wrapper">
+                <i class="bi bi-search"></i>
+
+                <input
+                  type="search"
+                  id="blogSearch"
+                  class="form-control"
+                  placeholder="Search articles..."
+                  aria-label="Search blog articles"
+                />
+              </div>
+            </div>
+
+            <div class="col-lg-3">
+              <select
+                id="blogSort"
+                class="form-select"
+                aria-label="Sort articles"
+              >
+                <option value="default">Default Order</option>
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="title">Title: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- CATEGORY FILTERS -->
+
+          <div
+            class="blog-filters d-flex flex-wrap justify-content-center gap-2 mt-4"
+          >
+            <button
+              class="btn btn-primary active"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All Articles
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="web"
+              aria-pressed="false"
+            >
+              Web Development
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="ai"
+              aria-pressed="false"
+            >
+              AI & Automation
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="cybersecurity"
+              aria-pressed="false"
+            >
+              Cybersecurity
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="business"
+              aria-pressed="false"
+            >
+              Business Technology
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="mobile"
+              aria-pressed="false"
+            >
+              Mobile Development
+            </button>
+
+            <button
+              class="btn btn-outline-primary"
+              data-filter="general"
+              aria-pressed="false"
+            >
+              Technology
+            </button>
+          </div>
+        </div>
+
+        <!-- ==================================
+                 BLOG ARTICLE CARDS
+            =================================== -->
+
+        <div class="row g-4" id="blog-container">
+          <!-- ARTICLE ONE -->
+
+          <div
+            class="col-md-6 col-lg-4 blog-card"
+            data-category="web"
+            data-date="2026-12-10"
+            data-title="Why Modern Businesses Need a Website"
+          >
+            <article class="blog-item h-100">
+              <div class="blog-image blog-image-one">
+                <i class="bi bi-globe2"></i>
+                <span>01</span>
+              </div>
+
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>Web Development</span>
+                  <span>December 10, 2026</span>
+                </div>
+
+                <h3>Why Modern Businesses Need a Website</h3>
+
+                <p>
+                  Discover how a professional website can help businesses
+                  establish an online presence, communicate with customers and
+                  showcase their services.
+                </p>
+
+                <div class="blog-footer">
+                  <span data-reading-time> 1 min read </span>
+
+                  <a
+                    href="blog-details.html"
+                    class="blog-link"
+                    data-blog-link="blog-details.html"
+                  >
+                    Read Article
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- ARTICLE TWO -->
+
+          <div
+            class="col-md-6 col-lg-4 blog-card"
+            data-category="ai"
+            data-date="2026-12-08"
+            data-title="Understanding AI and Agentic Workflows"
+          >
+            <article class="blog-item h-100">
+              <div class="blog-image blog-image-two">
+                <i class="bi bi-robot"></i>
+                <span>02</span>
+              </div>
+
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>AI & Automation</span>
+                  <span>December 8, 2026</span>
+                </div>
+
+                <h3>Understanding AI and Agentic Workflows</h3>
+
+                <p>
+                  Explore artificial intelligence and how agentic workflows can
+                  coordinate tasks, support decision-making and improve business
+                  processes.
+                </p>
+
+                <div class="blog-footer">
+                  <span data-reading-time> 1 min read </span>
+
+                  <a
+                    href="blog-details.html"
+                    class="blog-link"
+                    data-blog-link="blog-details.html"
+                  >
+                    Read Article
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- ARTICLE THREE -->
+
+          <div
+            class="col-md-6 col-lg-4 blog-card"
+            data-category="cybersecurity"
+            data-date="2026-12-05"
+            data-title="Understanding Cybersecurity for Small Businesses"
+          >
+            <article class="blog-item h-100">
+              <div class="blog-image blog-image-three">
+                <i class="bi bi-shield-lock"></i>
+                <span>03</span>
+              </div>
+
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>Cybersecurity</span>
+                  <span>December 5, 2026</span>
+                </div>
+
+                <h3>Understanding Cybersecurity for Small Businesses</h3>
+
+                <p>
+                  Learn why digital security matters and explore essential
+                  defensive practices that help protect business systems,
+                  information and users.
+                </p>
+
+                <div class="blog-footer">
+                  <span data-reading-time> 1 min read </span>
+
+                  <a
+                    href="blog-details.html"
+                    class="blog-link"
+                    data-blog-link="blog-details.html"
+                  >
+                    Read Article
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- ARTICLE FOUR -->
+
+          <div
+            class="col-md-6 col-lg-4 blog-card"
+            data-category="business"
+            data-date="2026-12-02"
+            data-title="How Business Automation Improves Productivity"
+          >
+            <article class="blog-item h-100">
+              <div class="blog-image blog-image-four">
+                <i class="bi bi-gear-wide-connected"></i>
+                <span>04</span>
+              </div>
+
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>Business Technology</span>
+                  <span>December 2, 2026</span>
+                </div>
+
+                <h3>How Business Automation Improves Productivity</h3>
+
+                <p>
+                  Understand how automating repetitive processes can reduce
+                  manual work, improve consistency and support efficient
+                  business operations.
+                </p>
+
+                <div class="blog-footer">
+                  <span data-reading-time> 1 min read </span>
+
+                  <a
+                    href="blog-details.html"
+                    class="blog-link"
+                    data-blog-link="blog-details.html"
+                  >
+                    Read Article
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- ARTICLE FIVE -->
+
+          <div
+            class="col-md-6 col-lg-4 blog-card"
+            data-category="mobile"
+            data-date="2026-11-28"
+            data-title="An Introduction to Android App Development"
+          >
+            <article class="blog-item h-100">
+              <div class="blog-image blog-image-five">
+                <i class="bi bi-phone"></i>
+                <span>05</span>
+              </div>
+
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>Mobile Development</span>
+                  <span>November 28, 2026</span>
+                </div>
+
+                <h3>An Introduction to Android App Development</h3>
+
+                <p>
+                  Discover the fundamentals of Android application development
+                  and the role mobile applications play in modern digital
+                  services.
+                </p>
+
+                <div class="blog-footer">
+                  <span data-reading-time> 1 min read </span>
+
+                  <a
+                    href="blog-details.html"
+                    class="blog-link"
+                    data-blog-link="blog-details.html"
+                  >
+                    Read Article
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- ARTICLE SIX -->
+
+          <div
+            class="col-md-6 col-lg-4 blog-card"
+            data-category="general"
+            data-date="2026-11-25"
+            data-title="Technology for Smarter Tomorrows"
+          >
+            <article class="blog-item h-100">
+              <div class="blog-image blog-image-six">
+                <i class="bi bi-lightbulb"></i>
+                <span>06</span>
+              </div>
+
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>Technology</span>
+                  <span>November 25, 2026</span>
+                </div>
+
+                <h3>Technology for Smarter Tomorrows</h3>
+
+                <p>
+                  Explore how thoughtful technology development can address
+                  practical challenges and create opportunities for individuals
+                  and businesses.
+                </p>
+
+                <div class="blog-footer">
+                  <span data-reading-time> 1 min read </span>
+
+                  <a
+                    href="blog-details.html"
+                    class="blog-link"
+                    data-blog-link="blog-details.html"
+                  >
+                    Read Article
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- NO ARTICLES MESSAGE -->
+
+        <div class="no-articles text-center py-5" hidden>
+          <i class="bi bi-search fs-1"></i>
+
+          <h3 class="mt-3">No Articles Found</h3>
+
+          <p>
+            We couldn't find articles matching your search. Try another keyword
+            or category.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         BLOG CALL TO ACTION
+    =========================================== -->
+
+    <section class="blog-cta py-5">
+      <div class="container">
+        <div class="blog-cta-content text-center">
+          <span class="section-subtitle"> LET'S BUILD THE FUTURE </span>
+
+          <h2>Have a Technology Idea?</h2>
+
+          <p>
+            Let's discuss how software, automation and innovative technology can
+            help bring your ideas to life.
+          </p>
+
+          <a href="contact.html" class="btn btn-primary">
+            Contact Peniricks
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer id="footer-container"></footer>
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <!-- BOOTSTRAP JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CORE JAVASCRIPT -->
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+
+    <!-- COMPONENTS -->
+
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/notifications.js"></script>
+
+    <!-- SHARED FUNCTIONALITY -->
+
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+
+    <!-- MAIN JAVASCRIPT -->
+
+    <script src="js/main.js"></script>
+
+    <!-- PAGE JAVASCRIPT -->
+
+    <script src="js/pages/blog.js"></script>
+  </body>
+</html>

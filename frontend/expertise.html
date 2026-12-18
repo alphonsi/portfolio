@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore the technical expertise of Peniricks Software Solutions in software development, web technologies, databases, AI, automation and cybersecurity."
+    />
+    <meta
+      name="keywords"
+      content="Peniricks Software Solutions, Technical Expertise, Software Development, Python, JavaScript, Django, AI, Cybersecurity"
+    />
+    <meta name="author" content="Peniricks Software Solutions" />
+
+    <title>Technical Expertise | Peniricks Software Solutions</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" href="assets/images/favicon.ico" />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- BOOTSTRAP -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- BOOTSTRAP ICONS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/pages/expertise.css" />
+  </head>
+
+  <body class="skills-page">
+    <!-- BACK TO HOME -->
+    <a href="index.html" class="back-home-fixed">
+      <i class="bi bi-arrow-left"></i>
+      <span>Back to Home</span>
+    </a>
+
+    <!-- NAVBAR -->
+    <div id="navbar-container"></div>
+
+    <!-- =========================
+         1. EXPERTISE HERO
+    ========================== -->
+
+    <header class="expertise-hero">
+      <div class="container">
+        <div class="expertise-hero-content text-center">
+          <span class="section-label">OUR TECHNICAL EXPERTISE</span>
+
+          <h1>
+            The Technology Behind
+            <span>Smarter Solutions</span>
+          </h1>
+
+          <p>
+            We combine modern programming technologies, intelligent automation
+            and secure development practices to build practical digital
+            solutions for businesses and individuals.
+          </p>
+
+          <a href="#expertise-section" class="btn btn-primary">
+            Explore Our Expertise
+            <i class="bi bi-arrow-down ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- =========================
+         2. EXPERTISE INTRODUCTION
+    ========================== -->
+
+    <section class="expertise-intro section-padding">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="section-label">WHAT WE BRING</span>
+
+            <h2>
+              Technology Skills That
+              <span>Drive Innovation</span>
+            </h2>
+
+            <p>
+              At Peniricks Software Solutions, our technical capabilities span
+              software engineering, web development, mobile applications,
+              database systems, artificial intelligence and cybersecurity.
+            </p>
+
+            <p>
+              We focus on selecting appropriate technologies for each project,
+              building maintainable systems and delivering solutions that
+              address real-world needs.
+            </p>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="expertise-intro-card">
+              <div class="expertise-intro-icon">
+                <i class="bi bi-cpu"></i>
+              </div>
+
+              <h3>Technology for Smarter Tomorrows</h3>
+
+              <p>
+                Combining technical knowledge with practical problem-solving to
+                create meaningful digital experiences.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         3. SKILLS DIRECTORY
+    ========================== -->
+
+    <section class="skills-section section-padding" id="expertise-section">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-label">OUR TECHNOLOGY STACK</span>
+
+          <h2>Explore Our Technical Capabilities</h2>
+
+          <p>
+            Discover the programming languages, frameworks and technical
+            disciplines used in our software development work.
+          </p>
+        </div>
+
+        <!-- SEARCH -->
+
+        <div class="skills-search-container">
+          <div class="input-group">
+            <span class="input-group-text">
+              <i class="bi bi-search"></i>
+            </span>
+
+            <input
+              type="search"
+              id="skillSearch"
+              class="form-control"
+              placeholder="Search technologies or capabilities..."
+              aria-label="Search technical expertise"
+            />
+          </div>
+        </div>
+
+        <!-- FILTER BUTTONS -->
+
+        <div class="skills-filters">
+          <button
+            type="button"
+            class="active"
+            data-filter="all"
+            aria-pressed="true"
+          >
+            All Expertise
+          </button>
+
+          <button type="button" data-filter="programming" aria-pressed="false">
+            Programming
+          </button>
+
+          <button type="button" data-filter="frontend" aria-pressed="false">
+            Frontend
+          </button>
+
+          <button type="button" data-filter="backend" aria-pressed="false">
+            Backend
+          </button>
+
+          <button type="button" data-filter="database" aria-pressed="false">
+            Databases
+          </button>
+
+          <button type="button" data-filter="mobile" aria-pressed="false">
+            Mobile
+          </button>
+
+          <button type="button" data-filter="ai" aria-pressed="false">
+            AI & Automation
+          </button>
+
+          <button type="button" data-filter="security" aria-pressed="false">
+            Cybersecurity
+          </button>
+        </div>
+
+        <!-- SKILLS GRID -->
+
+        <div class="row g-4 skills-grid">
+          <!-- PYTHON -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="programming">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-filetype-py"></i>
+              </div>
+
+              <h3>Python</h3>
+
+              <p>
+                Programming for backend development, automation and intelligent
+                applications.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="85"
+                  role="progressbar"
+                  aria-label="Python proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- JAVASCRIPT -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="programming">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-filetype-js"></i>
+              </div>
+
+              <h3>JavaScript</h3>
+
+              <p>
+                Interactive interfaces, browser functionality and dynamic web
+                experiences.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="85"
+                  role="progressbar"
+                  aria-label="JavaScript proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- C -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="programming">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+
+              <h3>C Programming</h3>
+
+              <p>
+                Foundational programming, structured logic and computational
+                problem-solving.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="70"
+                  role="progressbar"
+                  aria-label="C programming proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- KOTLIN -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="programming">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-phone"></i>
+              </div>
+
+              <h3>Kotlin</h3>
+
+              <p>
+                Programming language for modern Android application development.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="70"
+                  role="progressbar"
+                  aria-label="Kotlin proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- HTML -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="frontend">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-filetype-html"></i>
+              </div>
+
+              <h3>HTML5</h3>
+
+              <p>
+                Semantic markup and accessible structures for modern websites.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="90"
+                  role="progressbar"
+                  aria-label="HTML5 proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CSS -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="frontend">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-filetype-css"></i>
+              </div>
+
+              <h3>CSS3</h3>
+
+              <p>
+                Responsive layouts, visual styling and modern interface design.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="85"
+                  role="progressbar"
+                  aria-label="CSS3 proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BOOTSTRAP -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="frontend">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-bootstrap"></i>
+              </div>
+
+              <h3>Bootstrap</h3>
+
+              <p>
+                Responsive frontend development using reusable interface
+                components.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="80"
+                  role="progressbar"
+                  aria-label="Bootstrap proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- REACT -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="frontend">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-braces"></i>
+              </div>
+
+              <h3>React</h3>
+
+              <p>
+                Component-based development for interactive web applications.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="70"
+                  role="progressbar"
+                  aria-label="React proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DJANGO -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="backend">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-server"></i>
+              </div>
+
+              <h3>Django</h3>
+
+              <p>
+                Python-based backend development and structured web
+                applications.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="80"
+                  role="progressbar"
+                  aria-label="Django proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FLASK -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="backend">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-lightning"></i>
+              </div>
+
+              <h3>Flask</h3>
+
+              <p>Lightweight Python web applications and backend services.</p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="75"
+                  role="progressbar"
+                  aria-label="Flask proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- REST API -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="backend">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-diagram-3"></i>
+              </div>
+
+              <h3>REST APIs</h3>
+
+              <p>
+                Designing structured interfaces for communication between
+                applications.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="75"
+                  role="progressbar"
+                  aria-label="REST API proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTGRESQL -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="database">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-database"></i>
+              </div>
+
+              <h3>PostgreSQL</h3>
+
+              <p>
+                Relational database management, structured data and SQL queries.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="75"
+                  role="progressbar"
+                  aria-label="PostgreSQL proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ANDROID -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="mobile">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-android2"></i>
+              </div>
+
+              <h3>Android Development</h3>
+
+              <p>
+                Building mobile application experiences for Android devices.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="75"
+                  role="progressbar"
+                  aria-label="Android development proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="ai">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-robot"></i>
+              </div>
+
+              <h3>Artificial Intelligence</h3>
+
+              <p>
+                Applying AI technologies to practical software and business
+                challenges.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="70"
+                  role="progressbar"
+                  aria-label="Artificial intelligence proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AUTOMATION -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="ai">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-arrow-repeat"></i>
+              </div>
+
+              <h3>Business Automation</h3>
+
+              <p>
+                Streamlining repetitive processes through software and
+                intelligent workflows.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="75"
+                  role="progressbar"
+                  aria-label="Business automation proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CYBERSECURITY -->
+
+          <div class="col-md-6 col-lg-4 skill-card" data-category="security">
+            <div class="skill-card-inner">
+              <div class="skill-icon">
+                <i class="bi bi-shield-lock"></i>
+              </div>
+
+              <h3>Cybersecurity</h3>
+
+              <p>
+                Security-focused development, system protection and responsible
+                security research.
+              </p>
+
+              <div class="skill-progress-container">
+                <div
+                  class="skill-progress"
+                  data-progress="70"
+                  role="progressbar"
+                  aria-label="Cybersecurity proficiency"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- EMPTY SEARCH RESULT -->
+
+        <div class="no-skills text-center" hidden>
+          <i class="bi bi-search"></i>
+
+          <h3>No matching expertise found</h3>
+
+          <p>Try another search term or select a different category.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         4. DEVELOPMENT APPROACH
+    ========================== -->
+
+    <section class="expertise-approach section-padding">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-label">OUR APPROACH</span>
+
+          <h2>Beyond Knowing the Technology</h2>
+
+          <p>
+            Effective software development requires more than programming
+            languages. It requires thoughtful engineering and a commitment to
+            quality.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="approach-card">
+              <i class="bi bi-lightbulb"></i>
+              <h3>Problem Solving</h3>
+              <p>
+                Understanding real challenges and selecting appropriate
+                technical solutions.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="approach-card">
+              <i class="bi bi-shield-check"></i>
+              <h3>Security Awareness</h3>
+              <p>
+                Considering security and responsible development throughout the
+                software lifecycle.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="approach-card">
+              <i class="bi bi-arrow-up-right-circle"></i>
+              <h3>Continuous Improvement</h3>
+              <p>
+                Keeping our technical practices aligned with evolving
+                technologies and standards.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         5. CALL TO ACTION
+    ========================== -->
+
+    <section class="expertise-cta section-padding">
+      <div class="container">
+        <div class="expertise-cta-content text-center">
+          <span class="section-label">LET'S BUILD SOMETHING</span>
+
+          <h2>Have a Project in Mind?</h2>
+
+          <p>
+            Let's explore how the right technology can help turn your ideas into
+            practical digital solutions.
+          </p>
+
+          <a href="contact.html" class="btn btn-primary">
+            Discuss Your Project
+            <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <div id="footer-container"></div>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/notifications.js"></script>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+
+    <script src="js/pages/skills.js"></script>
+  </body>
+</html>

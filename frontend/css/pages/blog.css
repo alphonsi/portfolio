@@ -1,0 +1,618 @@
+/* =====================================================
+   PENIRICKS SOFTWARE SOLUTIONS
+   BLOG PAGE STYLESHEET
+   File: css/pages/blog.css
+===================================================== */
+
+/* =====================================
+   1. PAGE BASE
+===================================== */
+
+.blog-page {
+  --blog-primary: #2563eb;
+  --blog-primary-dark: #1d4ed8;
+  --blog-dark: #0f172a;
+  --blog-text: #475569;
+  --blog-muted: #64748b;
+  --blog-light: #f8fafc;
+  --blog-border: #e2e8f0;
+  --blog-white: #ffffff;
+
+  background: var(--blog-white);
+  color: var(--blog-dark);
+  overflow-x: hidden;
+}
+
+.blog-page section {
+  position: relative;
+}
+
+.blog-page .section-subtitle {
+  display: inline-block;
+  color: var(--blog-primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+/* =====================================
+   2. BLOG HERO
+===================================== */
+
+.blog-hero {
+  padding: 120px 0 100px;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(37, 99, 235, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #eff6ff, #ffffff 65%);
+}
+
+.blog-hero-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.blog-hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin-bottom: 25px;
+}
+
+.blog-hero h1 span {
+  display: block;
+  color: var(--blog-primary);
+}
+
+.blog-hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--blog-text);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.blog-hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.blog-hero-actions .btn {
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.blog-hero-actions .btn-primary {
+  background: var(--blog-primary);
+  border-color: var(--blog-primary);
+}
+
+.blog-hero-actions .btn-primary:hover {
+  background: var(--blog-primary-dark);
+  border-color: var(--blog-primary-dark);
+  transform: translateY(-3px);
+}
+
+.blog-hero-actions .btn-outline-primary:hover {
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   3. BLOG STATISTICS
+===================================== */
+
+.blog-stats {
+  padding: 55px 0;
+  background: var(--blog-white);
+}
+
+.blog-stat-card {
+  height: 100%;
+  padding: 30px 15px;
+  background: var(--blog-light);
+  border: 1px solid var(--blog-border);
+  border-radius: 14px;
+  transition: all 0.3s ease;
+}
+
+.blog-stat-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--blog-primary);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+}
+
+.blog-stat-card h3 {
+  color: var(--blog-primary);
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.blog-stat-card p {
+  color: var(--blog-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* =====================================
+   4. BLOG SECTION
+===================================== */
+
+.blog-section {
+  padding: 90px 0 !important;
+  background: var(--blog-light);
+}
+
+.blog-page .section-heading {
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blog-page .section-heading h2 {
+  color: var(--blog-dark);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.blog-page .section-heading p {
+  color: var(--blog-text);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* =====================================
+   5. SEARCH AND SORT
+===================================== */
+
+.blog-controls {
+  max-width: 950px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blog-search-wrapper {
+  position: relative;
+}
+
+.blog-search-wrapper > i {
+  position: absolute;
+  top: 50%;
+  left: 18px;
+  transform: translateY(-50%);
+  color: var(--blog-muted);
+  font-size: 1.1rem;
+  pointer-events: none;
+}
+
+.blog-search-wrapper .form-control {
+  min-height: 52px;
+  padding: 12px 20px 12px 48px;
+  border: 1px solid var(--blog-border);
+  border-radius: 10px;
+  background: var(--blog-white);
+  box-shadow: none;
+}
+
+.blog-search-wrapper .form-control:focus,
+.blog-controls .form-select:focus {
+  border-color: var(--blog-primary);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.blog-controls .form-select {
+  min-height: 52px;
+  border: 1px solid var(--blog-border);
+  border-radius: 10px;
+  background-color: var(--blog-white);
+  box-shadow: none;
+}
+
+/* =====================================
+   6. BLOG CATEGORY FILTERS
+===================================== */
+
+.blog-filters {
+  gap: 10px !important;
+}
+
+.blog-filters .btn {
+  padding: 9px 17px;
+  border-radius: 30px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.blog-filters .btn-primary {
+  background: var(--blog-primary);
+  border-color: var(--blog-primary);
+}
+
+.blog-filters .btn-outline-primary {
+  color: var(--blog-primary);
+  border-color: var(--blog-primary);
+  background: transparent;
+}
+
+.blog-filters .btn-outline-primary:hover {
+  color: var(--blog-white);
+  background: var(--blog-primary);
+  border-color: var(--blog-primary);
+}
+
+/* =====================================
+   7. BLOG CARDS
+===================================== */
+
+#blog-container {
+  align-items: stretch;
+}
+
+.blog-card {
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.blog-item {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: var(--blog-white);
+  border: 1px solid var(--blog-border);
+  border-radius: 16px;
+  transition: all 0.35s ease;
+}
+
+.blog-item:hover {
+  transform: translateY(-8px);
+  border-color: rgba(37, 99, 235, 0.4);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+}
+
+/* =====================================
+   8. BLOG IMAGE AREAS
+===================================== */
+
+.blog-image {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 210px;
+  overflow: hidden;
+}
+
+.blog-image > i {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 5rem;
+  transition: transform 0.4s ease;
+}
+
+.blog-item:hover .blog-image > i {
+  transform: scale(1.15);
+}
+
+.blog-image > span {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.blog-image-one {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+.blog-image-two {
+  background: linear-gradient(135deg, #7c3aed, #4c1d95);
+}
+
+.blog-image-three {
+  background: linear-gradient(135deg, #dc2626, #7f1d1d);
+}
+
+.blog-image-four {
+  background: linear-gradient(135deg, #0891b2, #155e75);
+}
+
+.blog-image-five {
+  background: linear-gradient(135deg, #059669, #065f46);
+}
+
+.blog-image-six {
+  background: linear-gradient(135deg, #d97706, #92400e);
+}
+
+/* =====================================
+   9. BLOG CONTENT
+===================================== */
+
+.blog-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 25px;
+}
+
+.blog-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.blog-meta span:first-child {
+  padding: 6px 11px;
+  color: var(--blog-primary);
+  background: #eff6ff;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.blog-meta span:last-child {
+  color: var(--blog-muted);
+  font-size: 0.75rem;
+}
+
+.blog-content h3 {
+  color: var(--blog-dark);
+  font-size: 1.2rem;
+  font-weight: 750;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.blog-content p {
+  color: var(--blog-text);
+  font-size: 0.92rem;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+/* =====================================
+   10. BLOG FOOTER
+===================================== */
+
+.blog-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid var(--blog-border);
+}
+
+.blog-footer > span {
+  color: var(--blog-muted);
+  font-size: 0.8rem;
+}
+
+.blog-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--blog-primary);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.blog-link:hover {
+  color: var(--blog-primary-dark);
+}
+
+.blog-link i {
+  transition: transform 0.3s ease;
+}
+
+.blog-link:hover i {
+  transform: translateX(5px);
+}
+
+/* =====================================
+   11. NO ARTICLES MESSAGE
+===================================== */
+
+.no-articles {
+  padding: 60px 20px !important;
+  color: var(--blog-muted);
+}
+
+.no-articles > i {
+  color: var(--blog-primary);
+}
+
+.no-articles h3 {
+  color: var(--blog-dark);
+  font-size: 1.5rem;
+  font-weight: 750;
+}
+
+.no-articles p {
+  max-width: 500px;
+  margin: 10px auto 0;
+  line-height: 1.7;
+}
+
+/* =====================================
+   12. BLOG CALL TO ACTION
+===================================== */
+
+.blog-cta {
+  padding: 90px 0 !important;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(255, 255, 255, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #1e40af, #1e3a8a);
+}
+
+.blog-cta-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.blog-cta .section-subtitle {
+  color: #bfdbfe;
+}
+
+.blog-cta h2 {
+  color: var(--blog-white);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.blog-cta p {
+  color: #dbeafe;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.blog-cta .btn {
+  padding: 13px 25px;
+  color: var(--blog-primary);
+  background: var(--blog-white);
+  border: 2px solid var(--blog-white);
+  border-radius: 8px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.blog-cta .btn:hover {
+  color: var(--blog-white);
+  background: transparent;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   13. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 991px) {
+  .blog-hero {
+    padding: 100px 0 80px;
+  }
+
+  .blog-section {
+    padding: 75px 0 !important;
+  }
+
+  .blog-image {
+    min-height: 190px;
+  }
+
+  .blog-image > i {
+    font-size: 4.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .blog-hero {
+    padding: 85px 0 70px;
+  }
+
+  .blog-hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .blog-hero p {
+    font-size: 1rem;
+  }
+
+  .blog-stats {
+    padding: 35px 0;
+  }
+
+  .blog-stat-card {
+    padding: 22px 10px;
+  }
+
+  .blog-stat-card h3 {
+    font-size: 1.9rem;
+  }
+
+  .blog-stat-card p {
+    font-size: 0.85rem;
+  }
+
+  .blog-section {
+    padding: 65px 0 !important;
+  }
+
+  .blog-filters .btn {
+    font-size: 0.8rem;
+    padding: 8px 13px;
+  }
+
+  .blog-content {
+    padding: 22px;
+  }
+
+  .blog-cta {
+    padding: 70px 0 !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .blog-hero {
+    padding: 75px 0 60px;
+  }
+
+  .blog-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .blog-hero-actions .btn {
+    width: 100%;
+  }
+
+  .blog-stat-card h3 {
+    font-size: 1.7rem;
+  }
+
+  .blog-image {
+    min-height: 180px;
+  }
+
+  .blog-image > i {
+    font-size: 4rem;
+  }
+
+  .blog-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .blog-cta h2 {
+    font-size: 1.9rem;
+  }
+}

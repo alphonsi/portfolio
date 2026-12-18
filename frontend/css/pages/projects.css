@@ -1,0 +1,604 @@
+/* =====================================================
+   PENIRICKS SOFTWARE SOLUTIONS
+   PROJECTS PAGE STYLESHEET
+   File: css/pages/projects.css
+===================================================== */
+
+/* =====================================
+   1. PAGE VARIABLES
+===================================== */
+
+.projects-page {
+  --projects-primary: #2563eb;
+  --projects-primary-dark: #1d4ed8;
+  --projects-dark: #0f172a;
+  --projects-text: #475569;
+  --projects-muted: #64748b;
+  --projects-light: #f8fafc;
+  --projects-border: #e2e8f0;
+  --projects-white: #ffffff;
+
+  background: var(--projects-white);
+  color: var(--projects-dark);
+  overflow-x: hidden;
+}
+
+.projects-page section {
+  position: relative;
+}
+
+.projects-page .section-subtitle {
+  display: inline-block;
+  color: var(--projects-primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+/* =====================================
+   2. PROJECTS HERO
+===================================== */
+
+.projects-hero {
+  padding: 120px 0 100px;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(37, 99, 235, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #eff6ff, #ffffff 65%);
+}
+
+.projects-hero-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.projects-hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin-bottom: 25px;
+}
+
+.projects-hero h1 span {
+  display: block;
+  color: var(--projects-primary);
+}
+
+.projects-hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--projects-text);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.projects-hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.projects-hero-actions .btn {
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.projects-hero-actions .btn-primary {
+  background: var(--projects-primary);
+  border-color: var(--projects-primary);
+}
+
+.projects-hero-actions .btn-primary:hover {
+  background: var(--projects-primary-dark);
+  border-color: var(--projects-primary-dark);
+  transform: translateY(-3px);
+}
+
+.projects-hero-actions .btn-outline-primary:hover {
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   3. PROJECT STATISTICS
+===================================== */
+
+.projects-stats {
+  padding: 55px 0;
+  background: var(--projects-white);
+}
+
+.stat-card {
+  height: 100%;
+  padding: 30px 15px;
+  background: var(--projects-light);
+  border: 1px solid var(--projects-border);
+  border-radius: 14px;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--projects-primary);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+}
+
+.stat-card h3 {
+  color: var(--projects-primary);
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  color: var(--projects-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* =====================================
+   4. PROJECTS SECTION
+===================================== */
+
+.projects-section {
+  padding: 90px 0 !important;
+  background: var(--projects-light);
+}
+
+.projects-page .section-heading {
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.projects-page .section-heading h2 {
+  color: var(--projects-dark);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.projects-page .section-heading p {
+  color: var(--projects-text);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* =====================================
+   5. SEARCH AND FILTER CONTROLS
+===================================== */
+
+.projects-controls {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.project-search-wrapper {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.project-search-wrapper > i {
+  position: absolute;
+  top: 50%;
+  left: 18px;
+  transform: translateY(-50%);
+  color: var(--projects-muted);
+  font-size: 1.1rem;
+  pointer-events: none;
+}
+
+.project-search-wrapper .form-control {
+  min-height: 55px;
+  padding: 12px 20px 12px 48px;
+  border: 1px solid var(--projects-border);
+  border-radius: 10px;
+  background: var(--projects-white);
+  box-shadow: none;
+}
+
+.project-search-wrapper .form-control:focus {
+  border-color: var(--projects-primary);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.project-filters {
+  gap: 10px !important;
+}
+
+.project-filters .btn {
+  padding: 9px 17px;
+  border-radius: 30px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.project-filters .btn-primary {
+  background: var(--projects-primary);
+  border-color: var(--projects-primary);
+}
+
+.project-filters .btn-outline-primary {
+  color: var(--projects-primary);
+  border-color: var(--projects-primary);
+  background: transparent;
+}
+
+.project-filters .btn-outline-primary:hover {
+  color: var(--projects-white);
+  background: var(--projects-primary);
+  border-color: var(--projects-primary);
+}
+
+/* =====================================
+   6. PROJECT CARDS
+===================================== */
+
+#projects-container {
+  align-items: stretch;
+}
+
+.project-card {
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.project-item {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: var(--projects-white);
+  border: 1px solid var(--projects-border);
+  border-radius: 16px;
+  transition: all 0.35s ease;
+}
+
+.project-item:hover {
+  transform: translateY(-8px);
+  border-color: rgba(37, 99, 235, 0.4);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+}
+
+/* =====================================
+   7. PROJECT IMAGE AREAS
+===================================== */
+
+.project-image {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 210px;
+  overflow: hidden;
+}
+
+.project-image > i {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 5rem;
+  transition: transform 0.4s ease;
+}
+
+.project-item:hover .project-image > i {
+  transform: scale(1.15);
+}
+
+.project-image > span {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.project-image-one {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+.project-image-two {
+  background: linear-gradient(135deg, #0891b2, #155e75);
+}
+
+.project-image-three {
+  background: linear-gradient(135deg, #7c3aed, #4c1d95);
+}
+
+.project-image-four {
+  background: linear-gradient(135deg, #475569, #1e293b);
+}
+
+.project-image-five {
+  background: linear-gradient(135deg, #059669, #065f46);
+}
+
+.project-image-six {
+  background: linear-gradient(135deg, #dc2626, #7f1d1d);
+}
+
+/* =====================================
+   8. PROJECT CONTENT
+===================================== */
+
+.project-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 25px;
+}
+
+.project-tags {
+  margin-bottom: 15px;
+}
+
+.project-tags span {
+  display: inline-block;
+  padding: 6px 12px;
+  color: var(--projects-primary);
+  background: #eff6ff;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.project-content h3 {
+  color: var(--projects-dark);
+  font-size: 1.25rem;
+  font-weight: 750;
+  margin-bottom: 12px;
+}
+
+.project-content p {
+  color: var(--projects-text);
+  font-size: 0.92rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* =====================================
+   9. PROJECT TECHNOLOGIES
+===================================== */
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  margin-bottom: 22px;
+}
+
+.project-technologies span {
+  padding: 6px 10px;
+  color: var(--projects-muted);
+  background: var(--projects-light);
+  border: 1px solid var(--projects-border);
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* =====================================
+   10. PROJECT LINKS
+===================================== */
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  color: var(--projects-primary);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.project-link i {
+  transition: transform 0.3s ease;
+}
+
+.project-link:hover {
+  color: var(--projects-primary-dark);
+}
+
+.project-link:hover i {
+  transform: translateX(5px);
+}
+
+/* =====================================
+   11. NO PROJECTS MESSAGE
+===================================== */
+
+.no-projects {
+  padding: 60px 20px !important;
+  color: var(--projects-muted);
+}
+
+.no-projects > i {
+  color: var(--projects-primary);
+}
+
+.no-projects h3 {
+  color: var(--projects-dark);
+  font-size: 1.5rem;
+  font-weight: 750;
+}
+
+.no-projects p {
+  max-width: 500px;
+  margin: 10px auto 0;
+  line-height: 1.7;
+}
+
+/* =====================================
+   12. CALL TO ACTION
+===================================== */
+
+.projects-cta {
+  padding: 90px 0 !important;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(255, 255, 255, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #1e40af, #1e3a8a);
+}
+
+.projects-cta-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.projects-cta .section-subtitle {
+  color: #bfdbfe;
+}
+
+.projects-cta h2 {
+  color: var(--projects-white);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.projects-cta p {
+  color: #dbeafe;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.projects-cta .btn {
+  padding: 13px 25px;
+  color: var(--projects-primary);
+  background: var(--projects-white);
+  border: 2px solid var(--projects-white);
+  border-radius: 8px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.projects-cta .btn:hover {
+  color: var(--projects-white);
+  background: transparent;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   13. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 991px) {
+  .projects-hero {
+    padding: 100px 0 80px;
+  }
+
+  .projects-section {
+    padding: 75px 0 !important;
+  }
+
+  .project-image {
+    min-height: 190px;
+  }
+
+  .project-image > i {
+    font-size: 4.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .projects-hero {
+    padding: 85px 0 70px;
+  }
+
+  .projects-hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .projects-hero p {
+    font-size: 1rem;
+  }
+
+  .projects-stats {
+    padding: 35px 0;
+  }
+
+  .stat-card {
+    padding: 22px 10px;
+  }
+
+  .stat-card h3 {
+    font-size: 1.9rem;
+  }
+
+  .stat-card p {
+    font-size: 0.85rem;
+  }
+
+  .projects-section {
+    padding: 65px 0 !important;
+  }
+
+  .project-filters .btn {
+    font-size: 0.8rem;
+    padding: 8px 13px;
+  }
+
+  .project-content {
+    padding: 22px;
+  }
+
+  .projects-cta {
+    padding: 70px 0 !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .projects-hero {
+    padding: 75px 0 60px;
+  }
+
+  .projects-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .projects-hero-actions .btn {
+    width: 100%;
+  }
+
+  .stat-card h3 {
+    font-size: 1.7rem;
+  }
+
+  .project-image {
+    min-height: 180px;
+  }
+
+  .project-image > i {
+    font-size: 4rem;
+  }
+
+  .project-content h3 {
+    font-size: 1.15rem;
+  }
+
+  .projects-cta h2 {
+    font-size: 1.9rem;
+  }
+}

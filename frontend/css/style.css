@@ -1,0 +1,416 @@
+/* =====================================================
+   PERSONAL PORTFOLIO WEBSITE
+   GLOBAL DESIGN SYSTEM
+   File: css/style.css
+===================================================== */
+
+/* =========================
+   1. GOOGLE FONTS
+========================= */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap");
+
+/* =========================
+   2. CSS VARIABLES
+========================= */
+
+:root {
+  /* Primary Colors */
+  --primary-color: #2563eb;
+  --primary-dark: #1d4ed8;
+  --primary-light: #60a5fa;
+
+  /* Accent Colors */
+  --accent-color: #06b6d4;
+  --accent-hover: #0891b2;
+
+  /* Light Theme */
+  --light-bg: #f8fafc;
+  --white: #ffffff;
+  --light-surface: #f1f5f9;
+  --light-border: #e2e8f0;
+
+  /* Dark Theme */
+  --dark-bg: #0f172a;
+  --dark-surface: #1e293b;
+  --dark-card: #172033;
+
+  /* Text Colors */
+  --text-dark: #0f172a;
+  --text-light: #f8fafc;
+  --text-muted: #64748b;
+  --text-muted-light: #94a3b8;
+
+  /* Status Colors */
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #dc2626;
+
+  /* Typography */
+  --font-primary: "DM Sans", sans-serif;
+  --font-heading: "Outfit", sans-serif;
+
+  /* Font Sizes */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.5rem;
+  --fs-3xl: 1.875rem;
+  --fs-4xl: 2.25rem;
+  --fs-5xl: 3rem;
+
+  /* Spacing */
+  --section-padding: 90px 0;
+  --container-width: 1200px;
+
+  /* Borders */
+  --border-radius-sm: 6px;
+  --border-radius: 12px;
+  --border-radius-lg: 20px;
+  --border-radius-full: 50px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 15px 40px rgba(15, 23, 42, 0.12);
+
+  /* Transitions */
+  --transition: all 0.3s ease;
+}
+
+/* =========================
+   3. GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-primary);
+  font-size: var(--fs-base);
+  line-height: 1.7;
+  color: var(--text-dark);
+  background: var(--light-bg);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+/* =========================
+   4. REUSABLE CONTAINERS
+========================= */
+
+.container {
+  width: min(90%, var(--container-width));
+  margin: 0 auto;
+}
+
+.section {
+  padding: var(--section-padding);
+}
+
+.section-light {
+  background: var(--light-bg);
+  color: var(--text-dark);
+}
+
+.section-dark {
+  background: var(--dark-bg);
+  color: var(--text-light);
+}
+
+/* =========================
+   5. SECTION HEADINGS
+========================= */
+
+.section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.section-heading h2 {
+  font-size: var(--fs-4xl);
+  margin-bottom: 15px;
+}
+
+.section-heading p {
+  color: var(--text-muted);
+}
+
+.section-dark .section-heading p {
+  color: var(--text-muted-light);
+}
+
+.section-subtitle {
+  display: inline-block;
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+/* =========================
+   6. BUTTONS
+========================= */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 28px;
+  border: 2px solid transparent;
+  border-radius: var(--border-radius-full);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-outline:hover {
+  background: var(--primary-color);
+  color: var(--white);
+}
+
+.btn-white {
+  background: var(--white);
+  color: var(--dark-bg);
+}
+
+.btn-white:hover {
+  background: var(--light-surface);
+  transform: translateY(-3px);
+}
+
+/* =========================
+   7. CARDS
+========================= */
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--light-border);
+  border-radius: var(--border-radius);
+  padding: 25px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.card-dark {
+  background: var(--dark-surface);
+  color: var(--text-light);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* =========================
+   8. FORM ELEMENTS
+========================= */
+
+.form-control {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid var(--light-border);
+  border-radius: var(--border-radius-sm);
+  background: var(--white);
+  outline: none;
+  transition: var(--transition);
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* =========================
+   9. TEXT UTILITIES
+========================= */
+
+.text-primary {
+  color: var(--primary-color);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.text-white {
+  color: var(--white);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.fw-bold {
+  font-weight: 700;
+}
+
+/* =========================
+   10. BADGES
+========================= */
+
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: var(--border-radius-full);
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--primary-color);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+/* =========================
+   11. DIVIDERS
+========================= */
+
+.divider {
+  width: 60px;
+  height: 4px;
+  background: var(--primary-color);
+  border-radius: var(--border-radius-full);
+  margin: 15px 0;
+}
+
+/* =========================
+   12. SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--light-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}
+
+/* =========================
+   13. SELECTION
+========================= */
+
+::selection {
+  background: var(--primary-color);
+  color: var(--white);
+}
+
+/* =========================
+   14. ANIMATIONS
+========================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* =========================
+   15. ACCESSIBILITY
+========================= */
+
+:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,542 @@
+/* =====================================================
+   PENIRICKS SOFTWARE SOLUTIONS
+   TECHNICAL EXPERTISE PAGE STYLESHEET
+   File: css/pages/expertise.css
+===================================================== */
+
+/* =========================
+   1. EXPERTISE HERO
+========================= */
+
+.expertise-hero {
+  position: relative;
+  padding: 160px 0 110px;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.expertise-hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.expertise-hero h1 {
+  margin: 20px 0;
+  color: var(--text-primary);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.expertise-hero h1 span,
+.expertise-intro h2 span {
+  display: block;
+  color: var(--primary-color);
+}
+
+.expertise-hero p {
+  max-width: 720px;
+  margin: 0 auto 30px;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.expertise-hero .btn {
+  padding: 13px 26px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* =========================
+   2. SECTION LABELS
+========================= */
+
+.expertise-hero .section-label,
+.expertise-intro .section-label,
+.skills-section .section-label,
+.expertise-approach .section-label,
+.expertise-cta .section-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--primary-color);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* =========================
+   3. INTRODUCTION SECTION
+========================= */
+
+.expertise-intro {
+  background: var(--bg-primary);
+}
+
+.expertise-intro h2 {
+  margin-bottom: 22px;
+  color: var(--text-primary);
+  font-size: clamp(1.9rem, 4vw, 2.7rem);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.expertise-intro p {
+  margin-bottom: 18px;
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  line-height: 1.9;
+}
+
+.expertise-intro-card {
+  padding: 45px 35px;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  background: var(--bg-secondary);
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.expertise-intro-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+}
+
+.expertise-intro-icon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 22px;
+  border-radius: 18px;
+  background: var(--primary-light);
+  color: var(--primary-color);
+  font-size: 2rem;
+}
+
+.expertise-intro-card h3 {
+  margin-bottom: 15px;
+  color: var(--text-primary);
+  font-size: 1.45rem;
+  font-weight: 750;
+}
+
+.expertise-intro-card p {
+  margin-bottom: 0;
+}
+
+/* =========================
+   4. SKILLS SECTION
+========================= */
+
+.skills-section {
+  background: var(--bg-secondary);
+}
+
+.skills-section .section-heading,
+.expertise-approach .section-heading {
+  max-width: 750px;
+  margin: 0 auto 45px;
+}
+
+.skills-section .section-heading h2,
+.expertise-approach .section-heading h2 {
+  margin-bottom: 15px;
+  color: var(--text-primary);
+  font-size: clamp(1.9rem, 4vw, 2.7rem);
+  font-weight: 800;
+}
+
+.skills-section .section-heading p,
+.expertise-approach .section-heading p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* =========================
+   5. SEARCH BAR
+========================= */
+
+.skills-search-container {
+  max-width: 650px;
+  margin: 0 auto 30px;
+}
+
+.skills-search-container .input-group {
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--bg-primary);
+}
+
+.skills-search-container .input-group-text {
+  padding: 12px 17px;
+  border: none;
+  background: transparent;
+  color: var(--primary-color);
+  font-size: 1.1rem;
+}
+
+.skills-search-container .form-control {
+  min-height: 52px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  box-shadow: none;
+}
+
+.skills-search-container .form-control::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+.skills-search-container .input-group:focus-within {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================
+   6. FILTER BUTTONS
+========================= */
+
+.skills-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 45px;
+}
+
+.skills-filters button {
+  padding: 10px 18px;
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.skills-filters button:hover,
+.skills-filters button.active {
+  border-color: var(--primary-color);
+  background: var(--primary-color);
+  color: #fff;
+}
+
+.skills-filters button:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
+/* =========================
+   7. SKILL CARDS
+========================= */
+
+.skills-grid {
+  align-items: stretch;
+}
+
+.skill-card {
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.skill-card[hidden] {
+  display: none !important;
+}
+
+.skill-card-inner {
+  height: 100%;
+  padding: 30px 25px;
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  background: var(--bg-primary);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.skill-card-inner:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+}
+
+.skill-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  background: var(--primary-light);
+  color: var(--primary-color);
+  font-size: 1.7rem;
+}
+
+.skill-card-inner h3 {
+  margin-bottom: 12px;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  font-weight: 750;
+}
+
+.skill-card-inner p {
+  min-height: 75px;
+  margin-bottom: 25px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* =========================
+   8. SKILL PROGRESS BARS
+========================= */
+
+.skill-progress-container {
+  width: 100%;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--border-color);
+}
+
+.skill-progress {
+  width: 0;
+  height: 100%;
+  border-radius: 20px;
+  background: var(--primary-color);
+  transition: width 1.2s ease;
+}
+
+/* =========================
+   9. EMPTY SEARCH MESSAGE
+========================= */
+
+.no-skills {
+  max-width: 500px;
+  margin: 45px auto 0;
+  padding: 35px 25px;
+  border: 1px dashed var(--border-color);
+  border-radius: 15px;
+  background: var(--bg-primary);
+}
+
+.no-skills[hidden] {
+  display: none !important;
+}
+
+.no-skills > i {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+  font-size: 2.5rem;
+}
+
+.no-skills h3 {
+  margin-bottom: 10px;
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.no-skills p {
+  margin-bottom: 0;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* =========================
+   10. DEVELOPMENT APPROACH
+========================= */
+
+.expertise-approach {
+  background: var(--bg-primary);
+}
+
+.approach-card {
+  height: 100%;
+  padding: 35px 28px;
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  background: var(--bg-secondary);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.approach-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+}
+
+.approach-card > i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 22px;
+  border-radius: 13px;
+  background: var(--primary-light);
+  color: var(--primary-color);
+  font-size: 1.6rem;
+}
+
+.approach-card h3 {
+  margin-bottom: 13px;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  font-weight: 750;
+}
+
+.approach-card p {
+  margin-bottom: 0;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+
+/* =========================
+   11. CALL TO ACTION
+========================= */
+
+.expertise-cta {
+  background: var(--bg-secondary);
+}
+
+.expertise-cta-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.expertise-cta h2 {
+  margin-bottom: 18px;
+  color: var(--text-primary);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+}
+
+.expertise-cta p {
+  margin-bottom: 28px;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.expertise-cta .btn {
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: 650;
+  transition: transform 0.3s ease;
+}
+
+.expertise-cta .btn:hover {
+  transform: translateY(-3px);
+}
+
+/* =========================
+   12. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 991px) {
+  .expertise-hero {
+    padding: 135px 0 90px;
+  }
+
+  .expertise-intro-card {
+    padding: 35px 25px;
+  }
+
+  .skill-card-inner {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .expertise-hero {
+    padding: 115px 0 70px;
+  }
+
+  .expertise-hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .expertise-hero p {
+    font-size: 1rem;
+  }
+
+  .expertise-intro h2 {
+    font-size: 2rem;
+  }
+
+  .skills-filters {
+    gap: 8px;
+  }
+
+  .skills-filters button {
+    padding: 9px 14px;
+    font-size: 0.82rem;
+  }
+
+  .skill-card-inner p {
+    min-height: auto;
+  }
+
+  .approach-card {
+    padding: 28px 23px;
+  }
+}
+
+@media (max-width: 480px) {
+  .expertise-hero h1 {
+    font-size: 2rem;
+  }
+
+  .expertise-intro-card {
+    padding: 30px 20px;
+  }
+
+  .skills-search-container .form-control {
+    font-size: 0.85rem;
+  }
+
+  .skills-filters button {
+    padding: 8px 12px;
+    font-size: 0.78rem;
+  }
+
+  .skill-card-inner {
+    padding: 25px 20px;
+  }
+
+  .expertise-cta h2 {
+    font-size: 1.9rem;
+  }
+
+  .expertise-cta .btn {
+    width: 100%;
+  }
+}
+
+/* =========================
+   13. REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-progress,
+  .skill-card,
+  .skill-card-inner,
+  .approach-card,
+  .expertise-intro-card,
+  .expertise-cta .btn {
+    transition: none;
+  }
+}
